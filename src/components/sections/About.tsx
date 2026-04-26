@@ -18,17 +18,24 @@ export function About() {
     <section id="about" className="py-24 max-w-5xl mx-auto px-6">
       <SectionTitle label={t('about.label')} title={t('about.title')} subtitle={t('about.subtitle')} />
 
-      <div className="grid md:grid-cols-2 gap-12 items-center">
+      <div className="grid md:grid-cols-2 gap-12 items-start">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="space-y-4 text-slate-400 leading-relaxed"
+          className="flex gap-5 items-stretch text-slate-400 leading-relaxed"
         >
-          <p>{t('about.bio1')}</p>
-          <p>{t('about.bio2')}</p>
-          <p>{t('about.bio3')}</p>
+          <img
+            src="/avatar.jpg"
+            alt="Maksym Ananchenko"
+            className="w-36 shrink-0 rounded-2xl object-cover object-top shadow-lg shadow-black/40 ring-1 ring-white/10 self-stretch"
+          />
+          <div className="space-y-4">
+            <p>{t('about.bio1')}</p>
+            <p>{t('about.bio2')}</p>
+            <p>{t('about.bio3')}</p>
+          </div>
         </motion.div>
 
         <motion.div
